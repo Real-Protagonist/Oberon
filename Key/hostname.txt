@@ -1,0 +1,5 @@
+0
+
+I use this to show the client locale machine on my intranet (using System.Net) :
+
+Dns.GetHostEntry(Request.UserHostAddress).HostName.ToString()

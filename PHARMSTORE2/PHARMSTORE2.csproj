@@ -1,0 +1,702 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{30B238BB-3F9F-4C9C-8FBC-CC433569DF48}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PHARMSTORE2</RootNamespace>
+    <AssemblyName>PHARMSTORE2</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ProductName>Oberon</ProductName>
+    <PublisherName>StarTech Corp</PublisherName>
+    <MinimumRequiredVersion>1.0.0.0</MinimumRequiredVersion>
+    <AutorunEnabled>true</AutorunEnabled>
+    <DisallowUrlActivation>true</DisallowUrlActivation>
+    <TrustUrlParameters>true</TrustUrlParameters>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>ob.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>2F852F09C8F71D0BBEE5C1B7081703BEDB93D1FE</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>PHARMSTORE2_1_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>PHARMSTORE2.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu.UI.WinForms.BunifuPanel">
+      <HintPath>..\..\DDS_System\packages\Bunifu.UI.WinForms.4.1.1\lib\Bunifu.UI.WinForms.BunifuPanel.dll</HintPath>
+    </Reference>
+    <Reference Include="Bunifu_UI_v1.52">
+      <HintPath>..\..\PharmStore\PharmStore\bin\Debug\Bunifu_UI_v1.52.dll</HintPath>
+    </Reference>
+    <Reference Include="Dapper">
+      <HintPath>..\..\DDS_Trainning\DDS_Trainning\bin\Debug\Dapper.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialSkin">
+      <HintPath>..\..\DDS_Trainning\DDS_Trainning\bin\Debug\MaterialSkin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common">
+      <HintPath>..\..\UNAC_SA\ORFEU\bin\Debug\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.SqlServer.ConnectionInfo, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.SqlServer.Management.Sdk.Sfc, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.SqlServer.Smo, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.SqlServer.SmoExtended, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="MySql.Data, Version=8.0.21.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.21\lib\net452\MySql.Data.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="mysqlbackup">
+      <HintPath>..\..\..\DLL\mysqlbackup.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Ubiety.Dns.Core, Version=2.2.1.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.21\lib\net452\Ubiety.Dns.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Zstandard.Net, Version=1.1.7.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.21\lib\net452\Zstandard.Net.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About\Abouts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="About\Abouts.Designer.cs">
+      <DependentUpon>Abouts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="About\Credits.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="About\Credits.Designer.cs">
+      <DependentUpon>Credits.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Back.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Back.Designer.cs">
+      <DependentUpon>Back.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BDConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BDConfig.Designer.cs">
+      <DependentUpon>BDConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cadastrar_Funcionarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cadastrar_Funcionarios.Designer.cs">
+      <DependentUpon>Cadastrar_Funcionarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cadastrar_Produts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cadastrar_Produts.designer.cs">
+      <DependentUpon>Cadastrar_Produts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Categoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Categoria.Designer.cs">
+      <DependentUpon>Categoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Compra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Compra.designer.cs">
+      <DependentUpon>Compra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Connect.cs" />
+    <Compile Include="Consulta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consulta.designer.cs">
+      <DependentUpon>Consulta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Empresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Empresa.Designer.cs">
+      <DependentUpon>Empresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FacturaType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FacturaType.Designer.cs">
+      <DependentUpon>FacturaType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FC.Designer.cs">
+      <DependentUpon>FC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FC2Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FC2Form.Designer.cs">
+      <DependentUpon>FC2Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fornecedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fornecedor.designer.cs">
+      <DependentUpon>Fornecedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FREmited.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FREmited.Designer.cs">
+      <DependentUpon>FREmited.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Funcoes.cs" />
+    <Compile Include="Gastos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gastos.Designer.cs">
+      <DependentUpon>Gastos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home.Designer.cs">
+      <DependentUpon>Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="iventarioNS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iventarioNS.Designer.cs">
+      <DependentUpon>iventarioNS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LICENSE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LICENSE.Designer.cs">
+      <DependentUpon>LICENSE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lista.cs" />
+    <Compile Include="Login1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login1.designer.cs">
+      <DependentUpon>Login1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lucros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lucros.Designer.cs">
+      <DependentUpon>Lucros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalF.Designer.cs">
+      <DependentUpon>ModalF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalNot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalNot.designer.cs">
+      <DependentUpon>ModalNot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PSW_ASSIST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PSW_ASSIST.Designer.cs">
+      <DependentUpon>PSW_ASSIST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FuncionarioListF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\FuncionarioListF.Designer.cs">
+      <DependentUpon>FuncionarioListF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\InventarioF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\InventarioF.Designer.cs">
+      <DependentUpon>InventarioF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ListaProdutosF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ListaProdutosF.Designer.cs">
+      <DependentUpon>ListaProdutosF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PPVencerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\PPVencerForm.Designer.cs">
+      <DependentUpon>PPVencerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ProdDesact.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ProdDesact.Designer.cs">
+      <DependentUpon>ProdDesact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ProdutosCat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ProdutosCat.Designer.cs">
+      <DependentUpon>ProdutosCat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SuplierForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\SuplierForm.Designer.cs">
+      <DependentUpon>SuplierForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\VendasFuncionarioF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\VendasFuncionarioF.Designer.cs">
+      <DependentUpon>VendasFuncionarioF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SAF-T\SAFT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SAF-T\SAFT.Designer.cs">
+      <DependentUpon>SAFT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SAF-T\xmlFile.cs" />
+    <Compile Include="Saft-File.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Saft-File.Designer.cs">
+      <DependentUpon>Saft-File.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplashScreen.Designer.cs">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StockEmp.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="StockEmp.designer.cs">
+      <DependentUpon>StockEmp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Theme_c#.cs" />
+    <Compile Include="UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl1.designer.cs">
+      <DependentUpon>UserControl1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios.Designer.cs">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vendas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vendas.Designer.cs">
+      <DependentUpon>Vendas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProdutosVencidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProdutosVencidos.Designer.cs">
+      <DependentUpon>ProdutosVencidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vendas_Saft.cs" />
+    <EmbeddedResource Include="About\Abouts.resx">
+      <DependentUpon>Abouts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="About\Credits.resx">
+      <DependentUpon>Credits.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Back.resx">
+      <DependentUpon>Back.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BDConfig.resx">
+      <DependentUpon>BDConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cadastrar_Funcionarios.resx">
+      <DependentUpon>Cadastrar_Funcionarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cadastrar_Produts.resx">
+      <DependentUpon>Cadastrar_Produts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Categoria.resx">
+      <DependentUpon>Categoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Compra.resx">
+      <DependentUpon>Compra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Consulta.resx">
+      <DependentUpon>Consulta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Empresa.resx">
+      <DependentUpon>Empresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factura.rdlc" />
+    <EmbeddedResource Include="FacturaType.resx">
+      <DependentUpon>FacturaType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FC.resx">
+      <DependentUpon>FC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FC2.rdlc" />
+    <EmbeddedResource Include="FC2Form.resx">
+      <DependentUpon>FC2Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fornecedor.resx">
+      <DependentUpon>Fornecedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FREmited.resx">
+      <DependentUpon>FREmited.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gastos.resx">
+      <DependentUpon>Gastos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home.resx">
+      <DependentUpon>Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="iventarioNS.resx">
+      <DependentUpon>iventarioNS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LICENSE.resx">
+      <DependentUpon>LICENSE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login1.resx">
+      <DependentUpon>Login1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lucros.resx">
+      <DependentUpon>Lucros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalF.resx">
+      <DependentUpon>ModalF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalNot.resx">
+      <DependentUpon>ModalNot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProdutosExp.rdlc" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="PSW_ASSIST.resx">
+      <DependentUpon>PSW_ASSIST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DesactivedProd.rdlc" />
+    <EmbeddedResource Include="Report\FuncionarioListF.resx">
+      <DependentUpon>FuncionarioListF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FuncionariosList.rdlc" />
+    <EmbeddedResource Include="Report\Inventario.rdlc" />
+    <EmbeddedResource Include="Report\InventarioF.resx">
+      <DependentUpon>InventarioF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\IventarioNSP.rdlc" />
+    <EmbeddedResource Include="Report\ListaProdutos.rdlc" />
+    <EmbeddedResource Include="Report\ListaProdutosF.resx">
+      <DependentUpon>ListaProdutosF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\PPVencerForm.resx">
+      <DependentUpon>PPVencerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ProdDesact.resx">
+      <DependentUpon>ProdDesact.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ProdutoCategoria.rdlc" />
+    <EmbeddedResource Include="Report\ProdutoPVen.rdlc" />
+    <EmbeddedResource Include="Report\ProdutosCat.resx">
+      <DependentUpon>ProdutosCat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Suplier.rdlc" />
+    <EmbeddedResource Include="Report\SuplierForm.resx">
+      <DependentUpon>SuplierForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\VendasFuncionarioF.resx">
+      <DependentUpon>VendasFuncionarioF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SAF-T\SAFT.resx">
+      <DependentUpon>SAFT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Saft-File.resx">
+      <DependentUpon>Saft-File.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashScreen.resx">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StockEmp.resx">
+      <DependentUpon>StockEmp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl1.resx">
+      <DependentUpon>UserControl1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios.resx">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vendas.resx">
+      <DependentUpon>Vendas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProdutosVencidos.resx">
+      <DependentUpon>ProdutosVencidos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\VendasFuncionarios.rdlc" />
+    <None Include="PHARMSTORE2_1_TemporaryKey.pfx" />
+    <None Include="PHARMSTORE2_TemporaryKey.pfx" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\DataSources\PharmStore.Lista.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SAFTAO.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8_User_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\password.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8_pill_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8_empty_box_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\farmacia-simbolo-png-4-Transparent-Images.png" />
+    <None Include="Resources\search.ico" />
+    <Content Include="bhole.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="bhole_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>bhole.mdf</DependentUpon>
+    </Content>
+    <None Include="Resources\receipt_90px.png" />
+    <None Include="Resources\printer_100px.png" />
+    <None Include="Resources\printer_90px.png" />
+    <None Include="Resources\icodelete.ico" />
+    <None Include="Resources\edit_property.ico" />
+    <None Include="Resources\edit_property_2.ico" />
+    <None Include="Resources\ob.png" />
+    <None Include="Resources\notification_48px.png" />
+    <Content Include="ob.ico" />
+    <None Include="Resources\ob.ico" />
+    <None Include="Resources\delete_100px.png" />
+    <None Include="Resources\back_to_50px.png" />
+    <None Include="Resources\database_administrator.ico" />
+    <None Include="Resources\notepad.ico" />
+    <None Include="Resources\calculator.ico" />
+    <None Include="Resources\microsoft_word.ico" />
+    <None Include="Resources\nota_fiscal_eletronica.ico" />
+    <None Include="Resources\logout_rounded_left.ico" />
+    <None Include="Resources\delete.ico" />
+    <None Include="Resources\cancel.ico" />
+    <None Include="Resources\add.ico" />
+    <None Include="Resources\being_sick.ico" />
+    <None Include="Resources\blood_sample.ico" />
+    <None Include="Resources\caduceus_medical.ico" />
+    <None Include="Resources\doctors_bag_1.ico" />
+    <None Include="Resources\gastrointestinal_tract.ico" />
+    <None Include="Resources\experiment_1.ico" />
+    <None Include="Resources\experiment.ico" />
+    <None Include="Resources\dose.ico" />
+    <None Include="Resources\gastroscopy.ico" />
+    <None Include="Resources\hand_with_a_pill.ico" />
+    <None Include="Resources\health_checkup.ico" />
+    <None Include="Resources\heart_with_pulse.ico" />
+    <None Include="Resources\heart_with_pulse1.ico" />
+    <None Include="Resources\herbal_medicine.ico" />
+    <None Include="Resources\lab_items.ico" />
+    <None Include="Resources\laboratory.ico" />
+    <None Include="Resources\nurse_male.ico" />
+    <None Include="Resources\mortar_and_pestle.ico" />
+    <None Include="Resources\medical_heart.ico" />
+    <None Include="Resources\medical_doctor.ico" />
+    <None Include="Resources\pill_1.ico" />
+    <None Include="Resources\pills.ico" />
+    <None Include="Resources\protection_mask.ico" />
+    <None Include="Resources\pulse.ico" />
+    <None Include="Resources\unicef.ico" />
+    <None Include="Resources\add_shopping_cart.ico" />
+    <None Include="Resources\credit_card_cash_withdrawal.ico" />
+    <None Include="Resources\cash_in_hand.ico" />
+    <None Include="Resources\e-commerce.ico" />
+    <None Include="Resources\icons8_paid.ico" />
+    <None Include="Resources\help.ico" />
+    <None Include="Resources\checkout.ico" />
+    <None Include="Resources\checkout_1.ico" />
+    <None Include="Resources\supplier.ico" />
+    <None Include="Resources\product.ico" />
+    <None Include="Resources\ob-removebg-preview.png" />
+    <None Include="Resources\avatar.png" />
+    <None Include="Resources\Captura de tela_20221027_231900.png" />
+    <Content Include="Rod_of_Asclepius_3.ico" />
+    <Content Include="Store.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Store_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>Store.mdf</DependentUpon>
+    </Content>
+    <None Include="Resources\icons8_cancel_64px.png" />
+    <None Include="Resources\Delete_96px.png" />
+    <None Include="Resources\checkout_200px.png" />
+    <None Include="Resources\icons8_checked_64px.png" />
+    <None Include="Resources\icons8_database_restore.ico" />
+    <None Include="Resources\icons8_data_backup.ico" />
+    <None Include="Resources\icons8_microsoft_excel.ico" />
+    <None Include="Resources\icons8_delete_50px_1.png" />
+    <None Include="Resources\Show.png" />
+    <None Include="Resources\Hide.png" />
+    <None Include="Resources\icons8_info.ico" />
+    <None Include="Resources\PNA1.png" />
+    <None Include="Resources\icons8_cheap_2_64px.png" />
+    <None Include="Resources\icons8_buy_64px.png" />
+    <None Include="Resources\log.png" />
+    <None Include="Resources\icons8_trolley_64px.png" />
+    <None Include="Resources\icons8_receive_cash_64px.png" />
+    <None Include="Resources\icons8_manager_64px.png" />
+    <None Include="Resources\icons8_conference_50px.png" />
+    <None Include="Resources\icons8_card_payment_64px.png" />
+    <None Include="Resources\icons8_home_64px.png" />
+    <None Include="Resources\Menu.png" />
+    <None Include="Resources\icons8_print_file_64px.png" />
+    <None Include="Resources\icons8_delete_64px.png" />
+    <None Include="Resources\icons8_update_64px.png" />
+    <None Include="Resources\icons8_remove_data_64px.png" />
+    <None Include="Resources\icons8_shopping_basket_100px.png" />
+    <None Include="Resources\Barcode_Reader.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 e x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.SqlLocalDB.15.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2019 Express LocalDB</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

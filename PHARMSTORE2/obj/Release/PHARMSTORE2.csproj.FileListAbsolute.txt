@@ -1,0 +1,340 @@
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\PHARMSTORE2.exe.config
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\PHARMSTORE2.exe
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\PHARMSTORE2.pdb
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Bunifu_UI_v1.52.dll
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Dapper.dll
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\MaterialSkin.dll
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Dapper.xml
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Cadastrar_Produts.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Compra.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Consulta.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\GESTFARMA_TEST.Form1.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Fornecedor.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Home.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\IMPAL.Login1.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.ModalNot.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Properties.Resources.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.StockEmp.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.UserControl1.resources
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.GenerateResource.Cache
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.exe
+c:\users\centaurus\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.pdb
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Bunifu.UI.WinForms.BunifuPanel.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.ReportViewer.WinForms.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\MySql.Data.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Bunifu.Licensing.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Google.Protobuf.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Zstandard.Net.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\K4os.Compression.LZ4.Streams.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\BouncyCastle.Crypto.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Ubiety.Dns.Core.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Renci.SshNet.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\System.Buffers.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\K4os.Compression.LZ4.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\K4os.Hash.xxHash.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Bunifu.UI.WinForms.BunifuPanel.xml
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\MySql.Data.xml
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Categoria.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.FC.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.InventarioF.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdutosCat.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Vendas.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\RdlCompile.cache
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\RdlCompile.compiled
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\mysqlbackup.dll
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.PHARMSTORE2.exe.config
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Back.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.iventarioNS.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Usuarios.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.VendasDia.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Store.mdf
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Store_log.ldf
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Cadastrar_Funcionarios.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.FC2Form.resources
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.csprojResolveAssemblyReference.cache
+C:\Users\CENTAURUS\documents\visual studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.LICENSE.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\PHARMSTORE2.exe.config
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.exe
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.pdb
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Store.mdf
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Store_log.ldf
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\PHARMSTORE2.exe
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\PHARMSTORE2.pdb
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.PHARMSTORE2.exe.config
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Back.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Cadastrar_Funcionarios.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Cadastrar_Produts.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Categoria.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Compra.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Consulta.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.FC.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.FC2Form.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\GESTFARMA_TEST.Form1.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.Fornecedor.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Home.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.iventarioNS.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.LICENSE.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\IMPAL.Login1.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.ModalNot.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Properties.Resources.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.InventarioF.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdutosCat.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.StockEmp.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PharmStore.UserControl1.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Usuarios.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Vendas.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.VendasDia.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.GenerateResource.Cache
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\RdlCompile.cache
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\RdlCompile.compiled
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Saft_File.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\bhole.mdf
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\bhole_log.ldf
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.ConnectionInfo.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.Management.Sdk.Sfc.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.Smo.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.SmoExtended.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.SqlEnum.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.Dmf.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.ServiceBrokerEnum.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\bin\Release\Microsoft.SqlServer.RegSvrEnum.dll
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.BDConfig.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Gastos.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Lucros.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.FuncionarioListF.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ListaProdutosF.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.PPVencerForm.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.VendasFuncionarioF.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.SAF_T.SAFT.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Empresa.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.FREmited.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.ModalF.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.FacturaType.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Abouts.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Credits.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.SuplierForm.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.SplashScreen.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.csprojResolveAssemblyReference.cache
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdDesact.resources
+C:\Users\Cleopatra\Documents\Visual Studio 2015\Projects\PHARMSTORE2\PHARMSTORE2\obj\Release\PHARMSTORE2.PSW_ASSIST.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\bhole.mdf
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\bhole_log.ldf
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\Store.mdf
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\Store_log.ldf
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.exe.config
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.exe.manifest
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.application
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.exe
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.pdb
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\Microsoft.ReportViewer.Common.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\System.Buffers.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\bin\Release\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.AssemblyReference.cache
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.SuggestedBindingRedirects.cache
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.exe.config
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Abouts.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Credits.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Back.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.BDConfig.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Cadastrar_Funcionarios.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Cadastrar_Produts.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Categoria.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Compra.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Consulta.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Empresa.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FacturaType.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FC.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FC2Form.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\GESTFARMA_TEST.Form1.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Fornecedor.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FREmited.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Gastos.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Home.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.iventarioNS.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.LICENSE.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\IMPAL.Login1.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Lucros.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.ModalF.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.ModalNot.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Properties.Resources.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.PSW_ASSIST.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.FuncionarioListF.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.InventarioF.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ListaProdutosF.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.PPVencerForm.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdDesact.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdutosCat.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.SuplierForm.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.VendasFuncionarioF.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.SAF_T.SAFT.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Saft_File.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.SplashScreen.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.StockEmp.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.UserControl1.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Usuarios.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Vendas.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.VendasDia.resources
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.GenerateResource.cache
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.CoreCompileInputs.cache
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.TrustInfo.xml
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.exe.manifest
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.application
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.CopyComplete
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.exe
+C:\Users\Veraax\source\repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.pdb
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\bhole.mdf
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\bhole_log.ldf
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\Store.mdf
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\Store_log.ldf
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.exe.config
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.exe.manifest
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.application
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.exe
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\PHARMSTORE2.pdb
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\bin\Release\Microsoft.ReportViewer.WinForms.dll
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.AssemblyReference.cache
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.SuggestedBindingRedirects.cache
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.exe.config
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Abouts.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Credits.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Back.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.BDConfig.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Cadastrar_Funcionarios.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Cadastrar_Produts.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Categoria.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Compra.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Consulta.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Empresa.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FacturaType.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FC.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FC2Form.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\GESTFARMA_TEST.Form1.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.Fornecedor.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.FREmited.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Gastos.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Home.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.iventarioNS.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.LICENSE.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\IMPAL.Login1.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Lucros.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.ModalF.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.ModalNot.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Properties.Resources.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.PSW_ASSIST.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.FuncionarioListF.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.InventarioF.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ListaProdutosF.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.PPVencerForm.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdDesact.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdutosCat.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.SuplierForm.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.VendasFuncionarioF.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.SAF_T.SAFT.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Saft_File.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.SplashScreen.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.StockEmp.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PharmStore.UserControl1.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Usuarios.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.Vendas.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.VendasDia.resources
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.GenerateResource.cache
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.CoreCompileInputs.cache
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.TrustInfo.xml
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.exe.manifest
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.application
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTO.841409BE.Up2Date
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.exe
+C:\Users\geral\Source\Repos\PharmStore\PHARMSTORE2\obj\Release\PHARMSTORE2.pdb
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.AssemblyReference.cache
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.SuggestedBindingRedirects.cache
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\Oberon.exe.config
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Abouts.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.About.Credits.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Back.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.BDConfig.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Cadastrar_Funcionarios.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.Cadastrar_Produts.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Categoria.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.Compra.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.Consulta.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Empresa.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.FacturaType.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.FC.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.FC2Form.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\GESTFARMA_TEST.Form1.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.Fornecedor.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.FREmited.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Gastos.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Home.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.iventarioNS.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.LICENSE.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\IMPAL.Login1.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Lucros.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.ModalF.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.ModalNot.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\Oberon.Properties.Resources.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.PSW_ASSIST.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.FuncionarioListF.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.InventarioF.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ListaProdutosF.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.PPVencerForm.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdDesact.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.ProdutosCat.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.SuplierForm.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Report.VendasFuncionarioF.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.SAF_T.SAFT.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Saft_File.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.SplashScreen.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.StockEmp.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PharmStore.UserControl1.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Usuarios.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.Vendas.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.VendasDia.resources
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.GenerateResource.cache
+C:\Users\geral\Source\Repos\OBERON\PHARMSTORE2\obj\Release\PHARMSTORE2.csproj.CoreCompileInputs.cache

@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:doc="urn:schemas-basda-org:schema-extensions:documentation" version="1.01_01" id="SAF-T_AO"
+    xmlns:ns="urn:OECD:StandardAuditFile-Tax:AO_1.01_01"
+    targetNamespace="urn:OECD:StandardAuditFile-Tax:AO_1.01_01"
+    elementFormDefault="qualified"
+    xmlns="urn:OECD:StandardAuditFile-Tax:AO_1.01_01" attributeFormDefault="unqualified"
+    xmlns:mstns="urn:OECD:StandardAuditFile-Tax:AO_1.01_01"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="AuditFile">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" ref="Header"/>
+        <xs:element name="MasterFiles">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" maxOccurs="unbounded" ref="GeneralLedgerAccounts"/>
+              <xs:element minOccurs="0" maxOccurs="unbounded" ref="Costumer"/>
+              <xs:element minOccurs="0" maxOccurs="unbounded" ref="Supplier"/>
+              <xs:element minOccurs="0" maxOccurs="unboouded" ref="Product"/>
+              <xs:element minOccurs="0" ref="TaxTable"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element minOccurs="0" ref="GeneralLedgerEntries"/>
+        <xs:element minOccurs="0" ref="SourceDocuments"/>
+      </xs:sequence>
+    </xs:complexType>
+
+    <xs:unique name="AccountIDConstraint">
+      <xs:selector xpath="ns:MasterFiles/ns:GeneralLedgerAccounts/ns:Account" />
+      <xs:field xpath="ns:AccountID" />
+    </xs:unique>
+    <xs:keyref name="GroupingCodeConstraint" refer="AccountIDConstraint">
+      <xs:selector xpath="ns:MasterFiles/ns:GeneralLedgerAccounts/ns:Account" />
+      <xs:field xpath="ns:GroupingCode"/>
+    </xs:keyref>
+    <xs:unique name="CustomerIDConstraint">
+      <xs:selector xpath="ns:MasterFiles/ns:Customer" />
+      <xs:field xpath="ns:CustomerID" />
+    </xs:unique>
+    <xs:unique name="SupplierIDConstraint">
+      <xs:selector xpath="ns:MasterFiles/ns:Supplier" />
+      <xs:field xpath="ns:SupplierID" />
+    </xs:unique>
+    <xs:unique name="ProductCodeConstraint">
+      <xs:selector xpath="ns:MasterFiles/ns:Product" />
+      <xs:field xpath="ns:ProductCode" />
+    </xs:unique>
+    <xs:keyref name="GeneralLedgerEntriesDebitLineAccountIDConstraint" refer="AccountIDConstraint">
+      <xs:selector xpath="ns:GeneralLedgerEntries/ns:Journal/ns:Transaction/ns:Lines/ns:DebitLine"/>
+      <xs:field xpath="ns:AccountID"/>
+    </xs:keyref>
+    <xs:keyref name="GeneralLedgerEntriesCreditLineAccountIDConstraint" refer="AccountIDConstraint">
+      <xs:selector xpath="ns:GeneralLedgerEntries/ns:Journal/ns:Transaction/ns:Lines/ns:CreditLine"/>
+      <xs:field xpath="ns:AccountID"/>
+    </xs:keyref>
+    <xs:keyref name="GeneralLedgerEntriesCustomerIDConstraint" refer="CustomerIDConstraint">
+      <xs:selector xpath="ns:GeneralLedgerEntries/ns:Journal/ns:Transaction"/>
+      <xs:field xpath="ns:CustomerID"/>
+    </xs:keyref>
+    <xs:unique name="GeneralLedgerEntriesJournalIdConstraint">
+      <xs:selector xpath="ns:GeneralLedgerEntries/ns:Journal"/>
+      <xs:field xpath="ns:JournalID"/>
+    </xs:unique>
+    <xs:keyref name="GeneralLedgerEntriesSupplierIDConstraint" refer="SupplierIDConstraint">
+      <xs:selector xpath="ns:GeneralLedgerEntries/ns:Journal/ns:Transaction"/>
+      <xs:field xpath="ns:SupplierID"/>
+    </xs:keyref>
+    <xs:unique name="GeneralLedgerEntriesTransactionIdConstraint">
+      <xs:selector xpath="ns:GeneralLedgerEntries/ns:Journal/ns:Transaction"/>
+      <xs:field xpath="ns:TransactionID"/>
+    </xs:unique>
+    <xs:unique name="InvoiceNoConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:SalesInvoices/ns:Invoice" />
+      <xs:field xpath="ns:InvoiceNo" />
+    </xs:unique>
+    <xs:keyref name="InvoiceCustomerIDConstraint" refer="CustomerIDConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:SalesInvoices/ns:Invoice" />
+      <xs:field xpath="ns:CustomerID" />
+    </xs:keyref>
+    <xs:keyref name="InvoiceProductCodeConstraint" refer="ProductCodeConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:SalesInvoices/ns:Invoice/ns:Line" />
+      <xs:field xpath="ns:ProductCode" />
+    </xs:keyref>
+    <xs:unique name="DocumentNumberConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:MovementOfGoods/ns:StockMovement" />
+      <xs:field xpath="ns:DocumentNumber" />
+    </xs:unique>
+    <xs:keyref name="StockMovementCustomerIDConstraint" refer="CustomerIDConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:MovementOfGoods/ns:StockMovement" />
+      <xs:field xpath="ns:CustomerID" />
+    </xs:keyref>
+    <xs:keyref name="StockMovementSupplierIDConstraint" refer="SupplierIDConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:MovementOfGoods/ns:StockMovement" />
+      <xs:field xpath="ns:SupplierID" />
+    </xs:keyref>
+    <xs:keyref name="StockMovementProductCodeConstraint" refer="ProductCodeConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:MovementOfGoods/ns:StockMovement/ns:Line" />
+      <xs:field xpath="ns:ProductCode" />
+    </xs:keyref>
+    <xs:unique name="WorkDocumentDocumentNumberConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:WorkingDocuments/ns:WorkDocument" />
+      <xs:field xpath="ns:DocumentNumber" />
+    </xs:unique>
+    <xs:keyref name="WorkDocumentDocumentCustomerIDConstraint" refer="CustomerIDConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:WorkingDocuments/ns:WorkDocument" />
+      <xs:field xpath="ns:CustomerID" />
+    </xs:keyref>
+    <xs:keyref name="WorkDocumentDocumentProductCodeConstraint" refer="ProductCodeConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:WorkingDocuments/ns:WorkDocument/ns:Line" />
+      <xs:field xpath="ns:ProductCode" />
+    </xs:keyref>
+    <xs:unique name="PaymentPaymentRefNoConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:Payments/ns:Payment" />
+      <xs:field xpath="ns:PaymentRefNo" />
+    </xs:unique>
+    <xs:keyref name="PaymentPaymentRefNoCustomerIDConstraint" refer="CustomerIDConstraint">
+      <xs:selector xpath="ns:SourceDocuments/ns:Payments/ns:Payment" />
+      <xs:field xpath="ns:CustomerID" />
+    </xs:keyref>
+  </xs:element>
+  
+  <!-- ESTRUTURA DO CABECALHO-->
+  <xs:element name="Header">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="AuditFileVersion"/>
+        <xs:element ref="CompanyID"/>
+        <xs:element name="TaxRegistrationNumber" type="SAFAOAngolaVatNumber"/>
+        <xs:element ref="TaxAccountingBasis" />
+        <xs:element ref="CompanyName" />
+        <xs:element minOccurs="0" ref="BusinessName" />
+        <xs:element ref="CompanyAddress" />
+        <xs:element ref="FiscalYear" />
+        <xs:element ref="StartDate" />
+        <xs:element ref="EndDate" />
+        <xs:element name="CurrencyCode" minOccurs="1" maxOccurs="1">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="AOA" />
+              <xs:enumeration value="USD" />
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+        <xs:element ref="DateCreated" />
+        <xs:element ref="TaxEntity" />
+        <xs:element ref="ProductCompanyTaxID" />
+        <xs:element ref="SoftwareValidationNumber" />
+        <xs:element ref="ProductID" />
+        <xs:element ref="ProductVersion" />
+        <xs:element minOccurs="0" ref="HeaderComment" />
+        <xs:element minOccurs="0" ref="Telephone" />
+        <xs:element minOccurs="0" ref="Fax" />
+        <xs:element minOccurs="0" ref="Email" />
+        <xs:element minOccurs="0" ref="Website" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  
+  <!-- ESTRUTURA FICHEIRO MESTRE -->
+  <xs:element name="GeneralLedgerAccounts">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Account" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AccountID" type="SAFAOGLAccountID" />
+              <xs:element ref="AccountDescription" />
+              <xs:element ref="OpeningDebitBalance" />
+              <xs:element ref="OpeningCreditBalance" />
+              <xs:element ref="ClosingDebitBalance" />
+              <xs:element ref="ClosingCreditBalance" />
+              <xs:element ref="GroupingCategory" />
+              <xs:element minOccurs="0" name="GroupingCode" type="SAFAOGLAccountID" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  
+  <!-- ESTRUTURA DE IMPOSTO -->
+  <xs:element name="TaxTable">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="1" maxOccurs="unbounded" ref="TaxTableEntry" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="TaxTableEntry">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="TaxType" />
+        <xs:element ref="TaxCountryRegion" minOccurs="0" />
+        <xs:element name="TaxCode" type="TaxTableEntryTaxCode" />
+        <xs:element name="Description" type="SAFAOtextTypeMandatoryMax255Car" />
+        <xs:element minOccurs="0" ref="TaxExpirationDate" />
+        <xs:choice>
+          <xs:element ref="TaxPercentage" />
+          <xs:element ref="TaxAmount" />
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
